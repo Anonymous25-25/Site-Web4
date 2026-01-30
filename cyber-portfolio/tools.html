@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan" data-font-size="normal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tools and technologies used by Younes Boussedari for penetration testing and cybersecurity.">
+    <meta name="keywords" content="tools, nmap, burp suite, metasploit, wireshark, cybersecurity tools">
+    <meta name="author" content="Younes Boussedari">
+    <meta name="theme-color" content="#0A0E1A">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tools & Technologies | Younes Boussedari">
+    <meta property="og:description" content="Industry-standard tools for penetration testing and security analysis.">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
+
+    <title>Tools & Technologies | Younes Boussedari</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>🛡️</span>
+                <span data-i18n="nav_home">Home</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="about.html" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+
+            <div class="navbar-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." aria-label="Search">
+                </div>
+
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <button id="controlsToggle" class="btn btn-ghost btn-sm" aria-label="Settings">
+                    ⚙️
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Panel -->
+    <div class="controls-panel" id="controlsPanel">
+        <div class="controls-section">
+            <h4 data-i18n="controls_theme">Theme</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-theme-btn="dark">🌙 Dark</button>
+                <button class="control-btn" data-theme-btn="light">☀️ Light</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_language">Language</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-lang-btn="en">🇬🇧 EN</button>
+                <button class="control-btn" data-lang-btn="fr">🇫🇷 FR</button>
+                <button class="control-btn" data-lang-btn="ar">🇲🇦 AR</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_accent">Accent Color</h4>
+            <div class="control-buttons">
+                <button class="accent-option active" data-accent="cyan" aria-label="Cyan"></button>
+                <button class="accent-option" data-accent="purple" aria-label="Purple"></button>
+                <button class="accent-option" data-accent="green" aria-label="Green"></button>
+                <button class="accent-option" data-accent="orange" aria-label="Orange"></button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_font_size">Font Size</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-font-btn="normal">Normal</button>
+                <button class="control-btn" data-font-btn="large">Large</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: calc(80px + var(--spacing-xl));">
+        <div class="section-header animate-on-scroll">
+            <h1 data-i18n="tools_title">Tools & Technologies</h1>
+            <p class="section-subtitle" data-i18n="tools_subtitle">
+                Industry-standard tools for penetration testing and security analysis
+            </p>
+        </div>
+    </section>
+
+    <!-- Offensive Tools Section -->
+    <section class="section tools-section">
+        <div class="container" style="max-width: 1400px;">
+            <div class="tools-category offensive animate-on-scroll">
+                <div class="tools-category-title">
+                    <span>🔴</span>
+                    <span data-i18n="tools_offensive">Offensive Security Tools</span>
+                </div>
+                <div class="tools-grid">
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🔍</div>
+                        <h3 class="tool-name">Nmap</h3>
+                        <p class="tool-description">Reconnaissance / Enumeration</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🕸️</div>
+                        <h3 class="tool-name">Burp Suite</h3>
+                        <p class="tool-description">Web Application Attacks</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">💉</div>
+                        <h3 class="tool-name">SQLmap</h3>
+                        <p class="tool-description">Automated SQL Injection</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🚀</div>
+                        <h3 class="tool-name">Metasploit</h3>
+                        <p class="tool-description">Exploitation Framework</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">📡</div>
+                        <h3 class="tool-name">Nikto</h3>
+                        <p class="tool-description">Web Server Scanning</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🔐</div>
+                        <h3 class="tool-name">Hydra</h3>
+                        <p class="tool-description">Brute Force Attacks</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">📂</div>
+                        <h3 class="tool-name">Gobuster</h3>
+                        <p class="tool-description">Directory & DNS Enumeration</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🎯</div>
+                        <h3 class="tool-name">ffuf</h3>
+                        <p class="tool-description">Fuzzing Web Parameters</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🔑</div>
+                        <h3 class="tool-name">John The Ripper</h3>
+                        <p class="tool-description">Password Cracking</p>
+                    </div>
+
+                    <div class="tool-card offensive">
+                        <div class="tool-icon">🖥️</div>
+                        <h3 class="tool-name">Enum4linux</h3>
+                        <p class="tool-description">SMB Enumeration</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Defensive Tools Section -->
+            <div class="tools-category defensive animate-on-scroll">
+                <div class="tools-category-title">
+                    <span>🔵</span>
+                    <span data-i18n="tools_defensive">Defensive Security Tools</span>
+                </div>
+                <div class="tools-grid">
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">📊</div>
+                        <h3 class="tool-name">Wireshark</h3>
+                        <p class="tool-description">Network Traffic Analysis</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">📈</div>
+                        <h3 class="tool-name">Splunk</h3>
+                        <p class="tool-description">Log Analysis & SIEM</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">📋</div>
+                        <h3 class="tool-name">ELK Stack</h3>
+                        <p class="tool-description">Centralized Logging</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">🛡️</div>
+                        <h3 class="tool-name">Wazuh</h3>
+                        <p class="tool-description">Host-based Intrusion Detection</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">🔎</div>
+                        <h3 class="tool-name">Suricata</h3>
+                        <p class="tool-description">Network IDS / IPS</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">📡</div>
+                        <h3 class="tool-name">Zeek</h3>
+                        <p class="tool-description">Network Security Monitoring</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">💻</div>
+                        <h3 class="tool-name">Sysmon</h3>
+                        <p class="tool-description">Endpoint Visibility</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">👁️</div>
+                        <h3 class="tool-name">mitrecaldera</h3>
+                        <p class="tool-description">Host-based Monitoring</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">🦠</div>
+                        <h3 class="tool-name">VirusTotal</h3>
+                        <p class="tool-description">Malware & IOC Analysis</p>
+                    </div>
+
+                    <div class="tool-card defensive">
+                        <div class="tool-icon">🚨</div>
+                        <h3 class="tool-name">velociraptor</h3>
+                        <p class="tool-description">Incident Response Platform</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Linux Core Section -->
+            <div class="tools-category linux animate-on-scroll">
+                <div class="tools-category-title">
+                    <span>🟢</span>
+                    <span data-i18n="tools_linux">Linux Core</span>
+                </div>
+                <div class="tools-grid">
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🐧</div>
+                        <h3 class="tool-name">Kali Linux</h3>
+                        <p class="tool-description">Penetration Testing OS</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🐧</div>
+                        <h3 class="tool-name">Parrot OS</h3>
+                        <p class="tool-description">Security Testing OS</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">⌨️</div>
+                        <h3 class="tool-name">Bash</h3>
+                        <p class="tool-description">Shell Scripting</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🐍</div>
+                        <h3 class="tool-name">Python</h3>
+                        <p class="tool-description">Security Scripting</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🔧</div>
+                        <h3 class="tool-name">Curl / Wget</h3>
+                        <p class="tool-description">HTTP Tools</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">📝</div>
+                        <h3 class="tool-name">Grep / Awk / Sed</h3>
+                        <p class="tool-description">Text Processing</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🌐</div>
+                        <h3 class="tool-name">Netcat</h3>
+                        <p class="tool-description">Network Utility</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">🔍</div>
+                        <h3 class="tool-name">Tcpdump</h3>
+                        <p class="tool-description">Packet Capture</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">📊</div>
+                        <h3 class="tool-name">SS</h3>
+                        <p class="tool-description">Socket Statistics</p>
+                    </div>
+
+                    <div class="tool-card linux">
+                        <div class="tool-icon">⚙️</div>
+                        <h3 class="tool-name">Systemd</h3>
+                        <p class="tool-description">Service Management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="section">
+        <div class="section-header animate-on-scroll">
+            <h2>Methodology</h2>
+            <p class="section-subtitle">How I approach security testing</p>
+        </div>
+
+        <div class="section-grid">
+            <div class="card animate-on-scroll">
+                <div class="card-icon">1️⃣</div>
+                <h3 class="card-title">Reconnaissance</h3>
+                <p class="card-description">
+                    Gather intelligence about the target using OSINT techniques, passive scanning,
+                    and information gathering to understand the attack surface.
+                </p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-icon">2️⃣</div>
+                <h3 class="card-title">Scanning & Enumeration</h3>
+                <p class="card-description">
+                    Actively scan the target to identify open ports, running services, and potential
+                    vulnerabilities that could be exploited.
+                </p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-icon">3️⃣</div>
+                <h3 class="card-title">Vulnerability Assessment</h3>
+                <p class="card-description">
+                    Analyze findings to identify security weaknesses, validate vulnerabilities,
+                    and assess their potential impact on the organization.
+                </p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-icon">4️⃣</div>
+                <h3 class="card-title">Exploitation</h3>
+                <p class="card-description">
+                    Develop and execute proof-of-concept exploits to demonstrate the real-world
+                    impact of identified vulnerabilities in a controlled manner.
+                </p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-icon">5️⃣</div>
+                <h3 class="card-title">Post-Exploitation</h3>
+                <p class="card-description">
+                    Maintain access, escalate privileges, and demonstrate the potential damage
+                    an attacker could cause after initial compromise.
+                </p>
+            </div>
+
+            <div class="card animate-on-scroll">
+                <div class="card-icon">6️⃣</div>
+                <h3 class="card-title">Reporting</h3>
+                <p class="card-description">
+                    Document all findings, provide remediation recommendations, and help
+                    the organization understand and address security weaknesses.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Younes Boussedari</h4>
+                <p>Junior Penetration Tester</p>
+                <p>Specializing in Web Application & Network Security</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                    <li><a href="tools.html" class="active" data-i18n="tools_title">Tools</a></li>
+                    <li><a href="articles.html" data-i18n="articles_title">Articles</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_services">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#services">Web App Testing</a></li>
+                    <li><a href="index.html#services">Network Pentesting</a></li>
+                    <li><a href="index.html#services">Vulnerability Scanning</a></li>
+                    <li><a href="index.html#services">Security Consulting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_contact">Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" aria-label="GitHub">📱</a>
+                    <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                    <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="footer_copyright">© 2024 Younes Boussedari. All rights reserved.</p>
+            <div class="disclaimer">
+                <strong data-i18n="disclaimer_title">Disclaimer:</strong>
+                <span data-i18n="disclaimer_text">All content on this website is for educational and ethical purposes only.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

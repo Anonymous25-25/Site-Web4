@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan" data-font-size="normal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Younes Boussedari - Junior Penetration Tester specializing in web application and network security.">
+    <meta name="keywords" content="about, penetration tester, cybersecurity, ethical hacking, red team">
+    <meta name="author" content="Younes Boussedari">
+    <meta name="theme-color" content="#0A0E1A">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Me | Younes Boussedari">
+    <meta property="og:description" content="Learn about Younes Boussedari, a cybersecurity student specializing in penetration testing and offensive security.">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
+
+    <title>About Me | Younes Boussedari</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>🛡️</span>
+                <span data-i18n="nav_home">Home</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="about.html" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="about.html" class="active" data-i18n="nav_about">About Me</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+
+            <div class="navbar-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." aria-label="Search">
+                </div>
+
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <button id="controlsToggle" class="btn btn-ghost btn-sm" aria-label="Settings">
+                    ⚙️
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Panel -->
+    <div class="controls-panel" id="controlsPanel">
+        <div class="controls-section">
+            <h4 data-i18n="controls_theme">Theme</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-theme-btn="dark">🌙 Dark</button>
+                <button class="control-btn" data-theme-btn="light">☀️ Light</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_language">Language</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-lang-btn="en">🇬🇧 EN</button>
+                <button class="control-btn" data-lang-btn="fr">🇫🇷 FR</button>
+                <button class="control-btn" data-lang-btn="ar">🇲🇦 AR</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_accent">Accent Color</h4>
+            <div class="control-buttons">
+                <button class="accent-option active" data-accent="cyan" aria-label="Cyan"></button>
+                <button class="accent-option" data-accent="purple" aria-label="Purple"></button>
+                <button class="accent-option" data-accent="green" aria-label="Green"></button>
+                <button class="accent-option" data-accent="orange" aria-label="Orange"></button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_font_size">Font Size</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-font-btn="normal">Normal</button>
+                <button class="control-btn" data-font-btn="large">Large</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: calc(80px + var(--spacing-xl));">
+        <div class="section-header animate-on-scroll">
+            <h1 data-i18n="about_title">About Me</h1>
+            <p class="section-subtitle" style="max-width: 800px;">
+                Cybersecurity Student | Penetration Testing | Offensive Security
+            </p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container" style="max-width: 1000px;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-xl); align-items: start;">
+                <!-- Profile Image -->
+                <div class="animate-on-scroll">
+                    <div class="card" style="text-align: center;">
+                        <div style="width: 200px; height: 200px; margin: 0 auto var(--spacing-md); border-radius: 50%; overflow: hidden; border: 3px solid var(--accent-primary); box-shadow: var(--glow-primary);">
+                            <!-- Profile image placeholder - replace with professional photo -->
+                            <img src="/assets/images/profile-placeholder.jpg"
+                                 alt="Younes Boussedari"
+                                 style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 style="margin-bottom: var(--spacing-xs);">Younes Boussedari</h3>
+                        <p style="color: var(--accent-primary); font-weight: 600;">Junior Penetration Tester</p>
+                        <div class="social-links" style="justify-content: center; margin-top: var(--spacing-md);">
+                            <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" aria-label="GitHub">📱</a>
+                            <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                            <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Text -->
+                <div class="animate-on-scroll">
+                    <div class="card">
+                        <h2 style="font-size: 1.5rem; margin-bottom: var(--spacing-md);">Professional Summary</h2>
+                        <p data-i18n="about_description">
+                            My name is Younes Boussedari, a cybersecurity student with a strong focus on
+                            Penetration Testing and offensive security. I specialize in identifying security
+                            weaknesses through structured testing methodologies, simulating real-world attacks,
+                            and analyzing how systems fail under adversarial conditions.
+                        </p>
+                        <p>
+                            Beyond exploitation, I am equally interested in how attacks are detected, investigated,
+                            and mitigated, which allows me to bridge the gap between Red Team activities and
+                            SOC operations.
+                        </p>
+                        <p>
+                            My objective is to help organizations understand their real attack surface, reduce risk,
+                            and improve their security posture before threats turn into incidents.
+                        </p>
+
+                        <div style="margin-top: var(--spacing-lg); padding: var(--spacing-md); background: var(--bg-primary); border-left: 3px solid var(--accent-primary); border-radius: var(--radius-md);">
+                            <h3 style="font-size: 1.125rem; margin-bottom: var(--spacing-sm);" data-i18n="about_mindset">
+                                Red + Blue Mindset
+                            </h3>
+                            <p style="margin-bottom: 0;" data-i18n="about_mindset_desc">
+                                "I focus on understanding how attacks really work, then think like a defender to
+                                detect and mitigate them."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section">
+        <div class="section-header animate-on-scroll">
+            <h2 data-i18n="skills_title">Skills & Competencies</h2>
+            <p class="section-subtitle" data-i18n="skills_subtitle">
+                Technical competencies and specialized knowledge
+            </p>
+        </div>
+
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <!-- Offensive Security -->
+            <div class="skill-category offensive animate-on-scroll" style="margin-bottom: var(--spacing-lg);">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🔴</div>
+                    <span class="skill-category-title" data-i18n="skills_offensive">Offensive Security</span>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Web Application Penetration Testing</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Identifying and exploiting vulnerabilities in web applications including SQLi, XSS, and authentication flaws.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Vulnerability Identification & Exploitation</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Systematic approach to finding security weaknesses and developing proof-of-concept exploits.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Reconnaissance & Enumeration</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Gathering intelligence about targets and mapping attack surfaces using OSINT and active scanning.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Ethical Hacking Methodologies</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Following industry-standard frameworks like OWASP, PTES, and OSSTMM for structured testing.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Defensive & SOC -->
+            <div class="skill-category defensive animate-on-scroll" style="margin-bottom: var(--spacing-lg);">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🔵</div>
+                    <span class="skill-category-title" data-i18n="skills_defensive">Defensive & SOC Foundations</span>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Security Monitoring & Log Analysis</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Analyzing logs from various sources to detect suspicious activities and potential security incidents.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Incident Response (Foundational)</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Understanding the incident response lifecycle and basic procedures for handling security incidents.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Threat Detection Concepts</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Knowledge of detection rules, SIEM correlation, and threat hunting fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Foundations -->
+            <div class="skill-category linux animate-on-scroll">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🟢</div>
+                    <span class="skill-category-title" data-i18n="skills_linux">Technical Foundations</span>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md);">
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Networking Fundamentals</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">TCP/IP, DNS, HTTP/HTTPS, network protocols, and understanding network traffic.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Linux & Windows Environments</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Proficiency in command-line operations, system administration, and security configurations.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Web Security Principles</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Understanding OWASP Top 10, secure coding practices, and common web vulnerabilities.</p>
+                    </div>
+                    <div class="card" style="padding: var(--spacing-md);">
+                        <h4 style="font-size: 1rem; margin-bottom: var(--spacing-sm);">Active Directory Basics</h4>
+                        <p style="font-size: 0.875rem; margin-bottom: 0;">Knowledge of AD structure, authentication, and common attack vectors in enterprise environments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Progress -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="section-header animate-on-scroll">
+            <h2>Skill Level</h2>
+            <p class="section-subtitle">Current proficiency across key areas</p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="card">
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Web Application Security</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Network Security</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Linux / Kali</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Log Analysis & SIEM</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label">
+                        <span>Scripting (Python/Bash)</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%;"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item" style="margin-bottom: 0;">
+                    <div class="progress-label">
+                        <span>Incident Response</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 60%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+        <div class="text-center animate-on-scroll">
+            <h2 style="margin-bottom: var(--spacing-md);">Ready to Collaborate?</h2>
+            <p style="max-width: 600px; margin: 0 auto var(--spacing-lg);">
+                I'm always looking to learn, collaborate, and take on new challenges in cybersecurity.
+                Let's connect and discuss how we can work together.
+            </p>
+            <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+                <a href="tools.html" class="btn btn-secondary">View My Tools</a>
+                <a href="articles.html" class="btn btn-ghost">Read My Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Younes Boussedari</h4>
+                <p>Junior Penetration Tester</p>
+                <p>Specializing in Web Application & Network Security</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">About Me</a></li>
+                    <li><a href="tools.html" data-i18n="tools_title">Tools</a></li>
+                    <li><a href="articles.html" data-i18n="articles_title">Articles</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_services">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#services">Web App Testing</a></li>
+                    <li><a href="index.html#services">Network Pentesting</a></li>
+                    <li><a href="index.html#services">Vulnerability Scanning</a></li>
+                    <li><a href="index.html#services">Security Consulting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_contact">Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" aria-label="GitHub">📱</a>
+                    <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                    <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="footer_copyright">© 2024 Younes Boussedari. All rights reserved.</p>
+            <div class="disclaimer">
+                <strong data-i18n="disclaimer_title">Disclaimer:</strong>
+                <span data-i18n="disclaimer_text">All content on this website is for educational and ethical purposes only.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

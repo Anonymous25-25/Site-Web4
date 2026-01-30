@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan" data-font-size="normal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Junior Penetration Tester specializing in web application and network security assessments. Ethical hacking and red team operations.">
+    <meta name="keywords" content="penetration testing, cybersecurity, ethical hacking, red team, web security, network security">
+    <meta name="author" content="Younes Boussedari">
+    <meta name="theme-color" content="#0A0E1A">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Younes Boussedari | Penetration Testing & Cybersecurity">
+    <meta property="og:description" content="Junior Penetration Tester specializing in web application and network security assessments.">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://yourdomain.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Younes Boussedari | Penetration Testing">
+    <meta name="twitter:description" content="Junior Penetration Tester specializing in web application and network security assessments.">
+    <meta name="twitter:image" content="/assets/images/og-image.jpg">
+
+    <title>Younes Boussedari | Penetration Testing & Cybersecurity</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>🛡️</span>
+                <span data-i18n="nav_home">Home</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="about.html" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+
+            <div class="navbar-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." aria-label="Search">
+                </div>
+
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <button id="controlsToggle" class="btn btn-ghost btn-sm" aria-label="Settings">
+                    ⚙️
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Panel -->
+    <div class="controls-panel" id="controlsPanel">
+        <div class="controls-section">
+            <h4 data-i18n="controls_theme">Theme</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-theme-btn="dark">🌙 Dark</button>
+                <button class="control-btn" data-theme-btn="light">☀️ Light</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_language">Language</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-lang-btn="en">🇬🇧 EN</button>
+                <button class="control-btn" data-lang-btn="fr">🇫🇷 FR</button>
+                <button class="control-btn" data-lang-btn="ar">🇲🇦 AR</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_accent">Accent Color</h4>
+            <div class="control-buttons">
+                <button class="accent-option active" data-accent="cyan" aria-label="Cyan"></button>
+                <button class="accent-option" data-accent="purple" aria-label="Purple"></button>
+                <button class="accent-option" data-accent="green" aria-label="Green"></button>
+                <button class="accent-option" data-accent="orange" aria-label="Orange"></button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_font_size">Font Size</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-font-btn="normal">Normal</button>
+                <button class="control-btn" data-font-btn="large">Large</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content animate-on-scroll">
+                <div class="hero-badge" data-i18n="hero_badge">Available for Hire</div>
+
+                <h1 data-i18n="hero_title">Penetration Testing</h1>
+
+                <p class="hero-subtitle" data-i18n="hero_subtitle">
+                    Offensive Security | Ethical Hacking | Red Team
+                </p>
+
+                <p class="hero-description" data-i18n="hero_description">
+                    I am Younes Boussedari, a cybersecurity student specializing in Penetration Testing.
+                    I focus on identifying vulnerabilities, exploiting security weaknesses,
+                    and helping organizations strengthen their defenses through ethical hacking.
+                </p>
+
+                <div class="hero-highlights">
+                    <div class="hero-highlight" data-i18n="hero_highlight_1">
+                        Web Application Testing
+                    </div>
+                    <div class="hero-highlight" data-i18n="hero_highlight_2">
+                        Network Penetration Testing
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn btn-primary" data-i18n="hero_cta_primary">
+                        Get Started
+                    </a>
+                    <a href="about.html" class="btn btn-secondary" data-i18n="hero_cta_secondary">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image animate-on-scroll">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-shape"></div>
+                    <div class="hero-image-inner">
+                        <!-- Profile image placeholder - replace with your photo -->
+                        <img src="/assets/images/profile-placeholder.jpg"
+                             alt="Younes Boussedari - Cybersecurity Professional"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="section-header animate-on-scroll">
+            <h2 data-i18n="services_title">Services</h2>
+            <p class="section-subtitle" data-i18n="services_subtitle">
+                Professional cybersecurity services to protect your organization
+            </p>
+        </div>
+
+        <div class="section-grid">
+            <div class="card service-card animate-on-scroll">
+                <div class="card-icon">🔍</div>
+                <div class="card-header">
+                    <h3 class="card-title" data-i18n="service_web_title">Web Application Testing</h3>
+                    <p class="card-description" data-i18n="service_web_desc">
+                        Identifying vulnerabilities such as SQL Injection, XSS, authentication flaws,
+                        and misconfigurations using tools like Burp Suite and manual testing techniques.
+                    </p>
+                </div>
+                <ul class="service-list">
+                    <li>SQL Injection Testing</li>
+                    <li>XSS Vulnerability Assessment</li>
+                    <li>Authentication Bypass</li>
+                    <li>Security Misconfigurations</li>
+                </ul>
+            </div>
+
+            <div class="card service-card animate-on-scroll">
+                <div class="card-icon">🌐</div>
+                <div class="card-header">
+                    <h3 class="card-title" data-i18n="service_network_title">Network Penetration Testing</h3>
+                    <p class="card-description" data-i18n="service_network_desc">
+                        Assessing network security by scanning, enumerating, and exploiting services
+                        using Nmap, Nessus, Metasploit, and Wireshark.
+                    </p>
+                </div>
+                <ul class="service-list">
+                    <li>Network Reconnaissance</li>
+                    <li>Service Enumeration</li>
+                    <li>Vulnerability Exploitation</li>
+                    <li>Post-Exploitation Analysis</li>
+                </ul>
+            </div>
+
+            <div class="card service-card animate-on-scroll">
+                <div class="card-icon">🛡️</div>
+                <div class="card-header">
+                    <h3 class="card-title" data-i18n="service_vuln_title">Vulnerability Scanning</h3>
+                    <p class="card-description" data-i18n="service_vuln_desc">
+                        Comprehensive vulnerability assessments using industry-standard tools and
+                        methodologies to identify security weaknesses.
+                    </p>
+                </div>
+                <ul class="service-list">
+                    <li>Automated Scanning</li>
+                    <li>Manual Verification</li>
+                    <li>Risk Assessment</li>
+                    <li>Remediation Guidance</li>
+                </ul>
+            </div>
+
+            <div class="card service-card animate-on-scroll">
+                <div class="card-icon">🧪</div>
+                <div class="card-header">
+                    <h3 class="card-title" data-i18n="service_labs_title">Ethical Hacking Labs</h3>
+                    <p class="card-description" data-i18n="service_labs_desc">
+                        Hands-on lab environments for testing and research, simulating real-world
+                        attack scenarios in controlled environments.
+                    </p>
+                </div>
+                <ul class="service-list">
+                    <li>Lab Environments</li>
+                    <li>CTF Challenges</li>
+                    <li>Research Projects</li>
+                    <li>Skill Development</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="section">
+        <div class="section-header animate-on-scroll">
+            <h2 data-i18n="skills_title">Skills & Expertise</h2>
+            <p class="section-subtitle" data-i18n="skills_subtitle">
+                Technical competencies and specialized knowledge
+            </p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-category offensive animate-on-scroll">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🔴</div>
+                    <span class="skill-category-title" data-i18n="skills_offensive">Offensive Security</span>
+                </div>
+                <div class="skill-list">
+                    <span class="skill-tag">Web App Pentesting</span>
+                    <span class="skill-tag">Network Pentesting</span>
+                    <span class="skill-tag">Burp Suite</span>
+                    <span class="skill-tag">Nmap</span>
+                    <span class="skill-tag">Metasploit</span>
+                    <span class="skill-tag">SQL Injection</span>
+                    <span class="skill-tag">XSS</span>
+                </div>
+            </div>
+
+            <div class="skill-category defensive animate-on-scroll">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🔵</div>
+                    <span class="skill-category-title" data-i18n="skills_defensive">Defensive Security</span>
+                </div>
+                <div class="skill-list">
+                    <span class="skill-tag">Log Analysis</span>
+                    <span class="skill-tag">Wireshark</span>
+                    <span class="skill-tag">Splunk</span>
+                    <span class="skill-tag">SIEM</span>
+                    <span class="skill-tag">Incident Response</span>
+                    <span class="skill-tag">Threat Hunting</span>
+                </div>
+            </div>
+
+            <div class="skill-category linux animate-on-scroll">
+                <div class="skill-category-header">
+                    <div class="skill-category-icon">🟢</div>
+                    <span class="skill-category-title" data-i18n="skills_linux">Linux & Operations</span>
+                </div>
+                <div class="skill-list">
+                    <span class="skill-tag">Kali Linux</span>
+                    <span class="skill-tag">Bash Scripting</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Automation</span>
+                    <span class="skill-tag">System Administration</span>
+                    <span class="skill-tag">Network Tools</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="about.html" class="btn btn-secondary" data-i18n="hero_cta_secondary">
+                Learn More
+            </a>
+            <a href="tools.html" class="btn btn-ghost" style="margin-left: 1rem;">
+                View All Tools →
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Articles -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="section-header animate-on-scroll">
+            <h2 data-i18n="articles_title">Articles & Research</h2>
+            <p class="section-subtitle" data-i18n="articles_subtitle">
+                Knowledge sharing and technical writeups
+            </p>
+        </div>
+
+        <div class="articles-grid">
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="/assets/images/article-sql.jpg" alt="SQL Injection" loading="lazy">
+                </div>
+                <div class="article-content">
+                    <span class="article-tag">Web Security</span>
+                    <h3 class="article-title">SQL Injection: From Discovery to Exploitation</h3>
+                    <p class="article-excerpt">
+                        A comprehensive guide to identifying, exploiting, and mitigating SQL injection
+                        vulnerabilities in web applications. Learn about different injection techniques,
+                        blind SQLi, and prevention strategies.
+                    </p>
+                    <div class="article-meta">
+                        <span class="article-date">Dec 2024</span>
+                        <a href="articles.html" class="article-read-more" data-i18n="article_read_more">Read More →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="/assets/images/article-xss.jpg" alt="XSS Attacks" loading="lazy">
+                </div>
+                <div class="article-content">
+                    <span class="article-tag">Client-Side</span>
+                    <h3 class="article-title">Cross-Site Scripting (XSS) Attack Vectors</h3>
+                    <p class="article-excerpt">
+                        Understanding reflected, stored, and DOM-based XSS attacks. Real-world examples
+                        and practical techniques for identifying and preventing XSS vulnerabilities.
+                    </p>
+                    <div class="article-meta">
+                        <span class="article-date">Nov 2024</span>
+                        <a href="articles.html" class="article-read-more" data-i18n="article_read_more">Read More →</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="/assets/images/article-network.jpg" alt="Network Enumeration" loading="lazy">
+                </div>
+                <div class="article-content">
+                    <span class="article-tag">Network Security</span>
+                    <h3 class="article-title">Network Enumeration with Nmap</h3>
+                    <p class="article-excerpt">
+                        Mastering Nmap for network discovery and service enumeration. Learn advanced
+                        scanning techniques, script usage, and how to interpret scan results effectively.
+                    </p>
+                    <div class="article-meta">
+                        <span class="article-date">Oct 2024</span>
+                        <a href="articles.html" class="article-read-more" data-i18n="article_read_more">Read More →</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="articles.html" class="btn btn-primary" data-i18n="article_read_more">
+                View All Articles →
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="section">
+        <div class="stats-grid">
+            <div class="stat-card animate-on-scroll">
+                <div class="stat-value" data-count="25">0</div>
+                <div class="stat-label" data-i18n="dashboard_stats_labs">Labs Completed</div>
+            </div>
+            <div class="stat-card animate-on-scroll">
+                <div class="stat-value" data-count="20">0</div>
+                <div class="stat-label" data-i18n="dashboard_stats_tools">Tools Mastered</div>
+            </div>
+            <div class="stat-card animate-on-scroll">
+                <div class="stat-value" data-count="15">0</div>
+                <div class="stat-label" data-i18n="dashboard_stats_articles">Articles Written</div>
+            </div>
+            <div class="stat-card animate-on-scroll">
+                <div class="stat-value" data-count="85">0</div>
+                <div class="stat-label" data-i18n="dashboard_stats_skills">Skills Level %</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Younes Boussedari</h4>
+                <p>Junior Penetration Tester</p>
+                <p>Specializing in Web Application & Network Security</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                    <li><a href="tools.html" data-i18n="tools_title">Tools</a></li>
+                    <li><a href="articles.html" data-i18n="articles_title">Articles</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_services">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Web App Testing</a></li>
+                    <li><a href="#services">Network Pentesting</a></li>
+                    <li><a href="#services">Vulnerability Scanning</a></li>
+                    <li><a href="#services">Security Consulting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_contact">Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" aria-label="GitHub">
+                        📱
+                    </a>
+                    <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        💼
+                    </a>
+                    <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" aria-label="Twitter">
+                        🐦
+                    </a>
+                    <a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" aria-label="Instagram">
+                        📸
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="footer_copyright">© 2024 Younes Boussedari. All rights reserved.</p>
+            <div class="disclaimer">
+                <strong data-i18n="disclaimer_title">Disclaimer:</strong>
+                <span data-i18n="disclaimer_text">All content on this website is for educational and ethical purposes only.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

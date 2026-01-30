@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="cyan" data-font-size="normal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Younes Boussedari - Junior Penetration Tester. Secure communication channels available.">
+    <meta name="keywords" content="contact, cybersecurity, penetration tester, email, social media">
+    <meta name="author" content="Younes Boussedari">
+    <meta name="theme-color" content="#0A0E1A">
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Younes Boussedari">
+    <meta property="og:description" content="Get in touch for cybersecurity services and collaborations.">
+    <meta property="og:image" content="/assets/images/og-image.jpg">
+
+    <title>Contact | Younes Boussedari</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <span>🛡️</span>
+                <span data-i18n="nav_home">Home</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                <li><a href="index.html#services" data-i18n="nav_services">Services</a></li>
+                <li><a href="about.html" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+            </ul>
+
+            <div class="navbar-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search..." aria-label="Search">
+                </div>
+
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <button id="controlsToggle" class="btn btn-ghost btn-sm" aria-label="Settings">
+                    ⚙️
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Settings Panel -->
+    <div class="controls-panel" id="controlsPanel">
+        <div class="controls-section">
+            <h4 data-i18n="controls_theme">Theme</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-theme-btn="dark">🌙 Dark</button>
+                <button class="control-btn" data-theme-btn="light">☀️ Light</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_language">Language</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-lang-btn="en">🇬🇧 EN</button>
+                <button class="control-btn" data-lang-btn="fr">🇫🇷 FR</button>
+                <button class="control-btn" data-lang-btn="ar">🇲🇦 AR</button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_accent">Accent Color</h4>
+            <div class="control-buttons">
+                <button class="accent-option active" data-accent="cyan" aria-label="Cyan"></button>
+                <button class="accent-option" data-accent="purple" aria-label="Purple"></button>
+                <button class="accent-option" data-accent="green" aria-label="Green"></button>
+                <button class="accent-option" data-accent="orange" aria-label="Orange"></button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h4 data-i18n="controls_font_size">Font Size</h4>
+            <div class="control-buttons">
+                <button class="control-btn active" data-font-btn="normal">Normal</button>
+                <button class="control-btn" data-font-btn="large">Large</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: calc(80px + var(--spacing-xl));">
+        <div class="section-header animate-on-scroll">
+            <h1 data-i18n="contact_title">Get In Touch</h1>
+            <p class="section-subtitle" data-i18n="contact_subtitle">
+                Secure communication channels
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact">
+        <div class="contact-container">
+            <!-- Contact Information -->
+            <div class="contact-info animate-on-scroll">
+                <!-- Email -->
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_email">Email</h4>
+                        <p>younes.boussedari@email.com</p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Primary contact for professional inquiries
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Phone / WhatsApp -->
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_phone">Phone / WhatsApp</h4>
+                        <p>+212 6 2831 5771</p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Available for urgent matters (Morocco)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- GitHub -->
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_github">GitHub</h4>
+                        <p><a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" style="color: var(--accent-primary);">github.com/Anonymous25-25</a></p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Projects, repositories, and code samples
+                        </p>
+                    </div>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_linkedin">LinkedIn</h4>
+                        <p><a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" style="color: var(--accent-primary);">linkedin.com/in/youness-boussedari</a></p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Professional network and career updates
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Twitter / X -->
+                <div class="contact-item">
+                    <div class="contact-icon">🐦</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_twitter">X (Twitter)</h4>
+                        <p><a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" style="color: var(--accent-primary);">x.com/bwsdary27603</a></p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Cybersecurity updates and thoughts
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Instagram -->
+                <div class="contact-item">
+                    <div class="contact-icon">📸</div>
+                    <div class="contact-content">
+                        <h4 data-i18n="contact_instagram">Instagram</h4>
+                        <p><a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" style="color: var(--accent-primary);">instagram.com/anony_mous_25_25</a></p>
+                        <p style="font-size: 0.875rem; color: var(--text-muted);">
+                            Personal updates and behind the scenes
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form animate-on-scroll">
+                <div class="card">
+                    <h2 style="margin-bottom: var(--spacing-md);">Send a Message</h2>
+                    <p style="margin-bottom: var(--spacing-lg); color: var(--text-secondary);">
+                        Fill out the form below and I'll get back to you as soon as possible.
+                    </p>
+
+                    <form id="contactForm">
+                        <div class="form-group" style="margin-bottom: var(--spacing-md);">
+                            <label for="name" class="form-label">Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                class="form-input"
+                                placeholder="Your name"
+                                required>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: var(--spacing-md);">
+                            <label for="email" class="form-label">Email</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="form-input"
+                                placeholder="your@email.com"
+                                required>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: var(--spacing-md);">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                class="form-input"
+                                placeholder="What is this about?"
+                                required>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: var(--spacing-md);">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                class="form-input"
+                                rows="5"
+                                placeholder="Your message..."
+                                required
+                                style="resize: vertical;"></textarea>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: var(--spacing-lg);">
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent" style="font-size: 0.875rem; color: var(--text-secondary);">
+                                    I agree that my data will be processed for the purpose of contacting me.
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            Send Message
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="formSuccess" style="display: none; text-align: center; padding: var(--spacing-lg);">
+                        <div style="font-size: 4rem; margin-bottom: var(--spacing-md);">✓</div>
+                        <h3 style="color: var(--accent-green); margin-bottom: var(--spacing-sm);">Message Sent!</h3>
+                        <p style="color: var(--text-secondary);">Thank you for reaching out. I'll get back to you soon.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="section">
+        <div class="section-header animate-on-scroll">
+            <h2>Connect on Social Media</h2>
+            <p class="section-subtitle">Follow me for cybersecurity content and updates</p>
+        </div>
+
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div class="social-links" style="justify-content: center; gap: var(--spacing-md);">
+                <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" class="social-link" style="width: 70px; height: 70px; font-size: 2rem;" aria-label="GitHub">
+                    📱
+                </a>
+                <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" class="social-link" style="width: 70px; height: 70px; font-size: 2rem;" aria-label="LinkedIn">
+                    💼
+                </a>
+                <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" class="social-link" style="width: 70px; height: 70px; font-size: 2rem;" aria-label="Twitter">
+                    🐦
+                </a>
+                <a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" class="social-link" style="width: 70px; height: 70px; font-size: 2rem;" aria-label="Instagram">
+                    📸
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="card animate-on-scroll" style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: var(--spacing-md);">🟢</div>
+            <h2 style="margin-bottom: var(--spacing-sm);">Available for Opportunities</h2>
+            <p style="color: var(--text-secondary); margin-bottom: var(--spacing-lg); max-width: 600px; margin-left: auto; margin-right: auto;">
+                I'm actively looking for penetration testing opportunities, internships, and collaborations
+                in cybersecurity. If you have a project or opportunity, let's connect!
+            </p>
+            <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+                <a href="mailto:younes.boussedari@email.com" class="btn btn-primary">
+                    Send Email
+                </a>
+                <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" class="btn btn-secondary">
+                    Connect on LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Younes Boussedari</h4>
+                <p>Junior Penetration Tester</p>
+                <p>Specializing in Web Application & Network Security</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_quick_links">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Me</a></li>
+                    <li><a href="tools.html" data-i18n="tools_title">Tools</a></li>
+                    <li><a href="articles.html" data-i18n="articles_title">Articles</a></li>
+                    <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_services">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html#services">Web App Testing</a></li>
+                    <li><a href="index.html#services">Network Pentesting</a></li>
+                    <li><a href="index.html#services">Vulnerability Scanning</a></li>
+                    <li><a href="index.html#services">Security Consulting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-i18n="footer_contact">Connect</h4>
+                <div class="social-links">
+                    <a href="https://github.com/Anonymous25-25" target="_blank" rel="noopener" aria-label="GitHub">📱</a>
+                    <a href="https://www.linkedin.com/in/youness-boussedari-34a93136b" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                    <a href="https://x.com/bwsdary27603" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://www.instagram.com/anony_mous_25_25" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="footer_copyright">© 2024 Younes Boussedari. All rights reserved.</p>
+            <div class="disclaimer">
+                <strong data-i18n="disclaimer_title">Disclaimer:</strong>
+                <span data-i18n="disclaimer_text">All content on this website is for educational and ethical purposes only.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/script.js"></script>
+    <script>
+        // Contact form handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const formSuccess = document.getElementById('formSuccess');
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+
+                    // Get form data
+                    const formData = new FormData(contactForm);
+                    const data = Object.fromEntries(formData);
+
+                    // Log form data (in real app, send to server)
+                    console.log('Form submitted:', data);
+
+                    // Show success message
+                    contactForm.style.display = 'none';
+                    formSuccess.style.display = 'block';
+
+                    // Reset form (in real app, this would be done after successful submission)
+                    setTimeout(() => {
+                        contactForm.reset();
+                        contactForm.style.display = 'block';
+                        formSuccess.style.display = 'none';
+                    }, 5000);
+                });
+            }
+        });
+    </script>
+</body>
+</html>
